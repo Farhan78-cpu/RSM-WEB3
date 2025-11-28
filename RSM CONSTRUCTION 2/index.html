@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSM Developers - Premium Construction Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+    .loading.hidden {
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.5s ease;
+    }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading" id="loading">
+        <div class="loader">
+            <div class="logo">RSM</div>
+            <div class="loading-text">Building Excellence Since 1999</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">🏗️</div>
+                <h2>RSM Developers</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#rates" class="nav-link">Rate List</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-cta">
+                <button class="cta-btn" onclick="scrollToSection('contact')">
+                    <span>Start Project</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="background-slider">
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGFraXN0YW5pJTIwaG91c2V8ZW58MHx8MHx8fDA%3D&w=1000&q=80')"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y29uc3RydWN0aW9ufGVufDB8fDB8fHww&w=1000&q=80')"></div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8bW9kZXJuJTIwaG91c2V8ZW58MHx8MHx8fDA%3D&w=1000&q=80')"></div>
+            </div>
+            <div class="background-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>EST. 1999</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Building Pakistan's</span>
+                <span class="title-line">Future With Excellence</span>
+            </h1>
+            
+            <p class="hero-subtitle">
+                25+ years of transforming Lahore's skyline with premium construction solutions. 
+                Licensed, EPA approved construction company with 6 months warranty on all projects.
+            </p>
+            
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('rates')">
+                    <span>View Rate List</span>
+                    <div class="btn-icon">→</div>
+                </button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">
+                    <span>Free Consultation</span>
+                </button>
+            </div>
+            
+            <div class="hero-scroll">
+                <div class="scroll-indicator"></div>
+                <span>Scroll to Explore</span>
+            </div>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number" data-count="200">0</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="25">0</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number" data-count="500">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About RSM Developers</h2>
+                <p class="section-subtitle">
+                    Licensed construction company with EPA approval and 6 months warranty on all projects
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="company-info">
+                        <h3>Professional Construction Services</h3>
+                        <p>RSM Developers is a fully licensed and EPA-approved construction company with over 25 years of experience in delivering premium construction projects across Pakistan.</p>
+                        
+                        <div class="certifications">
+                            <div class="certification-item">
+                                <i class="fas fa-certificate"></i>
+                                <div>
+                                    <h4>Licensed Company</h4>
+                                    <p>Fully registered and licensed construction company</p>
+                                </div>
+                            </div>
+                            <div class="certification-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>EPA Approved</h4>
+                                    <p>Environment Protection Agency approved construction practices</p>
+                                </div>
+                            </div>
+                            <div class="certification-item">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <h4>6 Months Warranty</h4>
+                                    <p>Comprehensive warranty on all construction projects</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-visual">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aG91c2V8ZW58MHx8MHx8fDA%3D&w=1000&q=80" alt="Modern Pakistani Home" class="about-image">
+                        <div class="image-overlay">
+                            <h3>25 Years of Trust</h3>
+                            <p>Building dreams across Pakistan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Approved Areas -->
+            <div class="approved-areas">
+                <h3>Approved Construction Areas</h3>
+                <div class="areas-grid">
+                    <div class="area-card">
+                        <i class="fas fa-city"></i>
+                        <h4>Lahore</h4>
+                        <p>DHA, Gulberg, Bahria Town, Model Town</p>
+                    </div>
+                    <div class="area-card">
+                        <i class="fas fa-building"></i>
+                        <h4>Islamabad</h4>
+                        <p>Bahria Town, DHA, Giga Mall Areas</p>
+                    </div>
+                    <div class="area-card">
+                        <i class="fas fa-home"></i>
+                        <h4>Karachi</h4>
+                        <p>DHA, Clifton, Bahria Town</p>
+                    </div>
+                    <div class="area-card">
+                        <i class="fas fa-university"></i>
+                        <h4>Rawalpindi</h4>
+                        <p>Bahria Town, DHA, Askari</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Add other sections here... -->
+
+<script>
+// Simple JavaScript - No Errors
+document.addEventListener('DOMContentLoaded', function() {
+    // Hide loading screen
+    setTimeout(() => {
+        const loading = document.getElementById('loading');
+        if (loading) loading.classList.add('hidden');
+    }, 2000);
+
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    // Navbar effect
+    window.addEventListener('scroll', function() {
+        const navbar = document.querySelector('.navbar');
+        if (navbar) {
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(26, 26, 26, 0.98)';
+            } else {
+                navbar.style.background = 'rgba(26, 26, 26, 0.95)';
+            }
+        }
+    });
+
+    // Form submission
+    const contactForm = document.querySelector('.contact-form');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! Zeshan Ahmed will contact you soon.');
+            this.reset();
+        });
+    }
+});
+
+function scrollToSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+}
+
+// Simple background slider
+function initBackgroundSlider() {
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+    
+    function showSlide(n) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        currentSlide = (n + slides.length) % slides.length;
+        slides[currentSlide].classList.add('active');
+    }
+    
+    setInterval(() => showSlide(currentSlide + 1), 5000);
+    showSlide(0);
+}
+
+// Initialize slider when page loads
+window.onload = initBackgroundSlider;
+</script>
+</body>
+</html>
